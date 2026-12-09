@@ -1,0 +1,11 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ],
+  "name": "sf-skills-example",
+  "namespace": "",
+  "sourceApiVersion": "62.0"
+}

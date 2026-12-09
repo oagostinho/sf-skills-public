@@ -1,0 +1,39 @@
+{
+  "name": "sf-skills",
+  "version": "0.1.1",
+  "description": "Agent Skills that reverse-engineer a Salesforce data model: objects, fields, relationships, org-wide sharing defaults, FLS, validation, diffs and exports.",
+  "keywords": [
+    "salesforce",
+    "agent-skills",
+    "claude-code",
+    "cursor",
+    "data-model",
+    "erd",
+    "sfdx",
+    "soql",
+    "field-level-security",
+    "sharing-model"
+  ],
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "cli": "node runtime/src/cli/index.ts",
+    "test": "node --test runtime/test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/sync-skills.mjs",
+    "check:skills": "node scripts/sync-skills.mjs --check"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "fflate": "^0.8.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,20 @@
+# Dependency update pull requests. fast-xml-parser and fflate are compiled into the committed skill
+# bundles, so an npm update pull request fails the "Committed skill bundles match the source" CI step
+# until someone runs `npm run build` on its branch and commits the regenerated skills/ files.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      dev-dependencies:
+        dependency-type: development
+    # @types/node follows the oldest supported Node (engines: >=24), not the newest.
+    ignore:
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

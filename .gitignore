@@ -1,0 +1,21 @@
+node_modules/
+*.model.json
+.env*
+.certs/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.csr
+*.srl
+
+# Salesforce CLI local state (org ids, caches)
+.sf/
+.sfdx/
+
+# Local agent settings can contain account names and machine-specific paths.
+.claude/settings.local.json
+
+# Intermediate bundle; the per-skill copies in skills/*/scripts are committed
+runtime/dist/
